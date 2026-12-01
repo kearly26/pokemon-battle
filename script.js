@@ -67,8 +67,8 @@ function Battle(data1,data2) {
     const total1 = totalStats(data1);
     const total2 = totalStats(data2);
 
-    const p1Wins = total1 > total2;
-    const p2Wins = total2 > total1;
+    const player1 = total1 > total2;
+    const player2 = total2 > total1;
 
     const battleCard = document.createElement("div");
     battleCard.classList.add("battle");
@@ -76,9 +76,9 @@ function Battle(data1,data2) {
     const result = document.createElement("h2");
     result.classList.add("battle-result");
 
-    if (p1Wins) {
+    if (player1) {
         result.textContent = `${data1.name} wins!`;
-    } else if (p2Wins) {
+    } else if (player2) {
         result.textContent = `${data2.name} wins!`;
     } else{
         result.textContent = `It's a tie!`;
@@ -86,8 +86,8 @@ function Battle(data1,data2) {
 
     const fight = document.createElement("div");
     fight.classList.add("fight");
-    fight.appendChild(Card(data1,total1,p1Wins));
-    fight.appendChild(Card(data2,total2,p2Wins));
+    fight.appendChild(Card(data1,total1,player1));
+    fight.appendChild(Card(data2,total2,player2));
 
     const remove = document.createElement("button");
     remove.setAttribute("type", "button");

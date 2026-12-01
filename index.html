@@ -5,41 +5,36 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
 
-    <h1>Pokemon Battle</h1>
-    
-    <form id="search-form">
-        <input type="text" id="PokemonName" placeholder="First Pokemon">
-        <span name="empty" class="empty-error">Enter a Pokemon!</span>
+    <main class="container">
+        <h1>Pokemon Battle</h1>
 
-        <input type="text" id="item-name" placeholder="Second Pokemon">
-        <span name="empty" class="empty-error">Enter a Pokemon!</span>
+        <form id="search-form">
+            <div class="input">
+                <label for="pokemon1">Pokemon 1</label>
+                <input type="text" id="pokemon1" placeholder="Pikachu">
+            </div>
 
-        <button type="click">Battle</button>
-    </form>
+            <div class="input">
+                <label for="pokemon2">Pokemon 2</label>
+                <input type="text" id="pokemon2" placeholder="Pikachu">
+            </div>
 
+            <button type="submit">Battle</button>
+        </form>
+    </main>
 
-    <form id="search-form">
-        <input type="text" id="item-name" placeholder="No Pokemon named pikachoo">
-        <button type="clear">Clear All</button>
-    </form>
+    <p id="message" class="message"></p>
 
-
-    <h1>Battle</h1>
-    <div class="line">
-        <button type="submit">Remove</button>
-        <img src="" alt="PokemonSprite" id="PokemonSprite" style="display: none;">
+    <div class="control">
+        <span id="count">0 Battles</span>
+        <button type="button" id="clear">Clear All</button>
     </div>
 
+    <section id="log" class="log"></section>
 
-    <h1>Results</h1>
-    <div>
-        <span style="color: green;"></span>
-        <button type="remove">Remove</button>
-    </div>
-
-    <script src="script.js"></script>
 </body>
 </html>
